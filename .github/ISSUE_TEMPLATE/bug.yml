@@ -1,0 +1,39 @@
+name: Signaler un bug / Report a bug
+description: Quelque chose ne marche pas dans Veylow / Something is wrong in Veylow
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ce message est **public** : n'y mets ni nom, ni adresse, ni mot de passe, ni capture d'écran avec des choses privées.
+        This message is **public**: no names, addresses, passwords or private screenshots.
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Que se passe-t-il ? / What happens?
+      placeholder: "Exemple : quand je clique sur l'Îlot, rien ne s'ouvre."
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Comment le refaire ? / How to reproduce it?
+      placeholder: |
+        1. J'ouvre…
+        2. Je clique sur…
+  - type: input
+    id: version
+    attributes:
+      label: Version de Veylow / Veylow version
+      description: Réglages › Général (déjà remplie si tu viens de Veylow)
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Version de Windows / Windows version
+  - type: input
+    id: ecrans
+    attributes:
+      label: Nombre d'écrans et zoom de Windows / Screens and Windows scaling
+      placeholder: "2 écrans, 125 %"
